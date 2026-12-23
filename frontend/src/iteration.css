@@ -1,0 +1,21 @@
+.it-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:12px;margin:18px 0}
+.it-box{padding:16px 18px;background:linear-gradient(120deg,#f0f5ff,#f7faff);border:1px solid #e0e8fd;border-radius:12px;display:grid;gap:5px;color:#536789}
+.it-box strong{font:600 26px/1.45 system-ui;color:#1a3161;font-variant-numeric:tabular-nums}
+.it-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.it-json{white-space:pre-wrap;overflow-wrap:anywhere;max-height:65vh;overflow:auto;padding:12px;background:#f6f8fc;border-radius:8px}
+.it-trace{height:64vh;overflow:auto}
+.it-trace section{padding:10px 4px;border-bottom:1px solid #e3e8f3}
+.iter .ant-tabs .ant-card{background:#fbfcff}
+@media(max-width:820px){.it-pair{grid-template-columns:1fr}}
+
+.it-flow>div{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.it-flow button{border:1px solid transparent;border-radius:8px;background:white;color:#445676;padding:7px 12px;cursor:pointer;font:inherit}
+.it-flow>div:first-child button{background:#f6f8fc;text-align:left;flex:1 0 140px;padding:14px;font-weight:600;color:#203455}
+.it-flow b{color:#7085aa;margin-right:9px;font-size:12px}
+.it-flow small{display:block;margin-top:7px;font-weight:400;color:#5a7090}
+.it-flow>div button:is(:hover,[aria-pressed=true]){border-color:#9fb4ff;background:#eef3ff;color:#254cce}
+.it-flow>div:last-child{border-bottom:1px solid #e8ecf5;padding-bottom:12px}
+.it-repair section{margin:16px 0;border-top:1px solid #e1e7f2;padding-top:14px;overflow-wrap:anywhere}
+.it-repair .ant-card-head-title{white-space:normal}
+
+.it-audit{padding:10px 18px;background:#fff;overflow-wrap:anywhere}.it-audit .it-json{white-space:pre-wrap;overflow-wrap:anywhere;max-height:340px}.it-audit details{margin:14px 0}.it-audit .ant-table-cell{word-break:break-word}
